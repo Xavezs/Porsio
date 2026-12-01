@@ -4,9 +4,10 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 /data/
-/artifacts/experiments/
+/artifacts/
+/training_results/experiments/
 *.zip
 *.keras
-!/artifacts/app_bundle/model.keras
+!/training_results/app_bundle/model.keras
 /frontend/node_modules/
 /frontend/dist/

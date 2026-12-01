@@ -8,7 +8,7 @@ import numpy as np
 import tensorflow as tf
 from sklearn.metrics import accuracy_score, f1_score, precision_score, recall_score
 
-from .common import ROOT, load_manifest, read_json, sha256_file, write_json
+from .common import ROOT, TRAINING_OUTPUT, load_manifest, read_json, sha256_file, write_json
 from .ml import class_names, compile_model, configure, build_model, dataset, enable_finetuning
 
 
@@ -109,7 +109,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--experiment", choices=["all", "baseline", "frozen", "finetune"], default="all")
     parser.add_argument("--manifest", type=Path, default=ROOT / "data/manifest.csv")
-    parser.add_argument("--output", type=Path, default=ROOT / "artifacts/experiments")
+    parser.add_argument("--output", type=Path, default=TRAINING_OUTPUT / "experiments")
     parser.add_argument("--epochs", type=int, default=25)
     parser.add_argument("--batch-size", type=int, default=32)
     parser.add_argument("--seed", type=int, default=42)

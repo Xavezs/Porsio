@@ -3,14 +3,14 @@ import argparse
 import shutil
 from pathlib import Path
 
-from .common import ROOT, read_json, sha256_file, write_json
+from .common import ROOT, TRAINING_OUTPUT, read_json, sha256_file, write_json
 from .nutrition import load_references
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--selection", type=Path, default=ROOT / "artifacts/selection.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "artifacts/app_bundle")
+    parser.add_argument("--selection", type=Path, default=TRAINING_OUTPUT / "selection.json")
+    parser.add_argument("--output", type=Path, default=TRAINING_OUTPUT / "app_bundle")
     args = parser.parse_args()
     selection = read_json(args.selection)
     model = args.selection.parent / selection["model_path"]

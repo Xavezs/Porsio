@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from .common import ROOT, read_json, sha256_file, write_json
+from .common import TRAINING_OUTPUT, read_json, sha256_file, write_json
 
 MODELS = ("baseline", "frozen", "finetune")
 LABELS = ("CNN baseline", "MobileNetV2 frozen", "MobileNetV2 fine-tuning")
@@ -106,7 +106,7 @@ def compare(directory, output):
            "Perbandingan kinerja tiga model",
            "Validation set yang sama · Checkpoint terbaik setiap model dipilih berdasarkan macro-F1 validation",
            "Lebih tinggi lebih baik. Precision, recall, dan F1 dirata-ratakan secara macro pada 13 kelas.\n"
-           "Sumber: artifacts/experiments/{baseline,frozen,finetune}/summary.json. Bukan perbandingan test set.")
+           "Sumber: summary.json dari tiap eksperimen. Bukan perbandingan test set.")
 
     minutes = [s["training_seconds"] / 60 for s in summaries]
     cumulative = [minutes[0], minutes[1], minutes[1] + minutes[2]]
@@ -180,8 +180,8 @@ def compare(directory, output):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--experiments", type=Path, default=ROOT / "artifacts/experiments")
-    parser.add_argument("--output", type=Path, default=ROOT / "artifacts/comparison")
+    parser.add_argument("--experiments", type=Path, default=TRAINING_OUTPUT / "experiments")
+    parser.add_argument("--output", type=Path, default=TRAINING_OUTPUT / "comparison")
     args = parser.parse_args()
     compare(args.experiments, args.output)
 

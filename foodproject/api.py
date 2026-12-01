@@ -13,7 +13,7 @@ from PIL import Image
 from pydantic import BaseModel, Field
 
 from .bundle import bundle_metadata, load_bundle_model
-from .common import ROOT, read_json
+from .common import ROOT, TRAINING_OUTPUT, read_json
 from .nutrition import estimate, estimate_padang, load_references, padang_components, portion_weight, portions_for
 
 LOGGER = logging.getLogger(__name__)
@@ -23,7 +23,11 @@ MAX_PHOTO_PIXELS = 40_000_000
 
 class Catalog:
     def __init__(self):
-        self.bundle = Path(os.environ.get("FOOD_APP_BUNDLE", ROOT / "artifacts/app_bundle"))
+        default_bundle = TRAINING_OUTPUT / "app_bundle"
+        legacy_bundle = ROOT / "artifacts/app_bundle"
+        if not (default_bundle / "metadata.json").is_file() and (legacy_bundle / "metadata.json").is_file():
+            default_bundle = legacy_bundle
+        self.bundle = Path(os.environ.get("FOOD_APP_BUNDLE", default_bundle))
         self.metadata = bundle_metadata(self.bundle) if (self.bundle / "metadata.json").is_file() else None
         folder = self.bundle if self.metadata else ROOT / "references"
         rows = load_references(folder / "nutrition.csv")

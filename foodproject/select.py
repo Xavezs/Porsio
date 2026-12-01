@@ -1,7 +1,7 @@
 """Pilih hanya dengan validation; tidak membaca test."""
 import argparse
 from pathlib import Path
-from .common import ROOT, read_json, write_json, sha256_file
+from .common import TRAINING_OUTPUT, read_json, write_json, sha256_file
 
 
 def select(experiments, output):
@@ -26,8 +26,8 @@ def select(experiments, output):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--experiments", type=Path, default=ROOT / "artifacts/experiments")
-    parser.add_argument("--output", type=Path, default=ROOT / "artifacts/selection.json")
+    parser.add_argument("--experiments", type=Path, default=TRAINING_OUTPUT / "experiments")
+    parser.add_argument("--output", type=Path, default=TRAINING_OUTPUT / "selection.json")
     args = parser.parse_args()
     args.output.parent.mkdir(parents=True, exist_ok=True)
     select(args.experiments, args.output)

@@ -1,2 +1,2 @@
 * text=auto
-/artifacts/app_bundle/*.csv -text whitespace=cr-at-eol
+/training_results/app_bundle/*.csv -text whitespace=cr-at-eol

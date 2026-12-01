@@ -22,9 +22,9 @@ Buka **http://127.0.0.1:8000**. Unggah foto JPG/PNG, cek hasil prediksi, lalu ma
 
 Pada 870 foto uji, MobileNetV2 fine-tuned mendapat akurasi **86,44%** dan macro-F1 **86,17%**.
 
-[Grafik perbandingan tiga model](artifacts/comparison) · [Confusion matrix](artifacts/final_test/confusion_matrix.png)
+[Grafik perbandingan tiga model](training_results/comparison) · [Confusion matrix](training_results/final_test/confusion_matrix.png)
 
-`artifacts/` berisi hasil training. `app_bundle/` menyimpan model dan data gizi yang dipakai aplikasi. `comparison/` berisi grafik perbandingan, dan `final_test/` berisi hasil evaluasi model akhir.
+`training_results/` berisi model dan data gizi di `app_bundle/`, grafik perbandingan di `comparison/`, dan evaluasi model akhir di `final_test/`.
 
 ## Training ulang
 

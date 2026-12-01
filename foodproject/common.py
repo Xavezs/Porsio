@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+TRAINING_OUTPUT = ROOT / "training_results"
 
 
 def read_json(path):

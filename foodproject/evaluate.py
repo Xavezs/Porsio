@@ -6,15 +6,15 @@ import numpy as np
 import tensorflow as tf
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, f1_score
 
-from .common import ROOT, read_json, sha256_file, write_csv, write_json
+from .common import ROOT, TRAINING_OUTPUT, read_json, sha256_file, write_csv, write_json
 from .ml import configure, dataset
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--selection", type=Path, default=ROOT / "artifacts/selection.json")
+    parser.add_argument("--selection", type=Path, default=TRAINING_OUTPUT / "selection.json")
     parser.add_argument("--manifest", type=Path, default=ROOT / "data/manifest.csv")
-    parser.add_argument("--output", type=Path, default=ROOT / "artifacts/final_test")
+    parser.add_argument("--output", type=Path, default=TRAINING_OUTPUT / "final_test")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError("Hasil evaluasi sudah ada. Test tidak dipakai untuk tuning berulang.")
