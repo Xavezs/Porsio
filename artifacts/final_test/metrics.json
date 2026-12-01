@@ -1,0 +1,148 @@
+{
+  "experiment": "finetune",
+  "selection": {
+    "experiment": "finetune",
+    "model_path": "experiments/finetune/best.keras",
+    "model_sha256": "5e4a2b62ad86bb9b4241191950f25d8cb962ca154e6a31b722a0a49fa7c45a7b",
+    "class_names": [
+      "Ayam Goreng",
+      "Burger",
+      "French Fries",
+      "Gado-Gado",
+      "Ikan Goreng",
+      "Mie Goreng",
+      "Nasi Goreng",
+      "Nasi Padang",
+      "Pizza",
+      "Rawon",
+      "Rendang",
+      "Sate",
+      "Soto"
+    ],
+    "manifest_sha256": "5c0463b174f1a962e94f58a45d1d934090365f74a4db2482c3d9dda37bfbbf54",
+    "selection_metric": "validation macro-F1",
+    "validation_macro_f1": 0.8724694525993909,
+    "comparison": [
+      {
+        "experiment": "baseline",
+        "accuracy": 0.5596330275229358,
+        "macro_precision": 0.5808510785297628,
+        "macro_recall": 0.5584418168492995,
+        "macro_f1": 0.5530238501971391
+      },
+      {
+        "experiment": "frozen",
+        "accuracy": 0.8692660550458715,
+        "macro_precision": 0.8747557088146556,
+        "macro_recall": 0.8674103599934342,
+        "macro_f1": 0.8664830892783695
+      },
+      {
+        "experiment": "finetune",
+        "accuracy": 0.875,
+        "macro_precision": 0.8762487025380609,
+        "macro_recall": 0.8736599446879348,
+        "macro_f1": 0.8724694525993909
+      }
+    ]
+  },
+  "accuracy": 0.864367816091954,
+  "macro_f1": 0.8617066682564738,
+  "classification_report": {
+    "Ayam Goreng": {
+      "precision": 0.8055555555555556,
+      "recall": 0.8656716417910447,
+      "f1-score": 0.8345323741007195,
+      "support": 67.0
+    },
+    "Burger": {
+      "precision": 0.9857142857142858,
+      "recall": 0.971830985915493,
+      "f1-score": 0.9787234042553191,
+      "support": 71.0
+    },
+    "French Fries": {
+      "precision": 0.9142857142857143,
+      "recall": 0.9142857142857143,
+      "f1-score": 0.9142857142857143,
+      "support": 70.0
+    },
+    "Gado-Gado": {
+      "precision": 0.7564102564102564,
+      "recall": 0.8805970149253731,
+      "f1-score": 0.8137931034482758,
+      "support": 67.0
+    },
+    "Ikan Goreng": {
+      "precision": 0.8235294117647058,
+      "recall": 0.8484848484848485,
+      "f1-score": 0.835820895522388,
+      "support": 66.0
+    },
+    "Mie Goreng": {
+      "precision": 0.9272727272727272,
+      "recall": 0.7727272727272727,
+      "f1-score": 0.8429752066115702,
+      "support": 66.0
+    },
+    "Nasi Goreng": {
+      "precision": 0.8378378378378378,
+      "recall": 0.9117647058823529,
+      "f1-score": 0.8732394366197183,
+      "support": 68.0
+    },
+    "Nasi Padang": {
+      "precision": 0.7692307692307693,
+      "recall": 0.6451612903225806,
+      "f1-score": 0.7017543859649122,
+      "support": 62.0
+    },
+    "Pizza": {
+      "precision": 0.9104477611940298,
+      "recall": 0.9104477611940298,
+      "f1-score": 0.9104477611940298,
+      "support": 67.0
+    },
+    "Rawon": {
+      "precision": 0.9230769230769231,
+      "recall": 0.8823529411764706,
+      "f1-score": 0.9022556390977443,
+      "support": 68.0
+    },
+    "Rendang": {
+      "precision": 0.8412698412698413,
+      "recall": 0.8153846153846154,
+      "f1-score": 0.828125,
+      "support": 65.0
+    },
+    "Sate": {
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.8571428571428571,
+      "support": 66.0
+    },
+    "Soto": {
+      "precision": 0.8552631578947368,
+      "recall": 0.9701492537313433,
+      "f1-score": 0.9090909090909091,
+      "support": 67.0
+    },
+    "accuracy": 0.864367816091954,
+    "macro avg": {
+      "precision": 0.8653764801159526,
+      "recall": 0.862079989538689,
+      "f1-score": 0.8617066682564738,
+      "support": 870.0
+    },
+    "weighted avg": {
+      "precision": 0.8666782155860836,
+      "recall": 0.864367816091954,
+      "f1-score": 0.8635388425263023,
+      "support": 870.0
+    }
+  },
+  "n_images": 870,
+  "batch_prediction_seconds_including_loading": 13.158494064000479,
+  "amortized_ms_per_image": 15.124705820690206,
+  "timing_note": "Throughput batch termasuk pembacaan/preprocessing; bukan latency satu unggahan aplikasi."
+}

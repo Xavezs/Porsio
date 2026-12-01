@@ -1,0 +1,71 @@
+{
+  "experiment": "finetune",
+  "model_path": "model.keras",
+  "model_sha256": "5e4a2b62ad86bb9b4241191950f25d8cb962ca154e6a31b722a0a49fa7c45a7b",
+  "class_names": [
+    "Ayam Goreng",
+    "Burger",
+    "French Fries",
+    "Gado-Gado",
+    "Ikan Goreng",
+    "Mie Goreng",
+    "Nasi Goreng",
+    "Nasi Padang",
+    "Pizza",
+    "Rawon",
+    "Rendang",
+    "Sate",
+    "Soto"
+  ],
+  "manifest_sha256": "5c0463b174f1a962e94f58a45d1d934090365f74a4db2482c3d9dda37bfbbf54",
+  "selection_metric": "validation macro-F1",
+  "validation_macro_f1": 0.8724694525993909,
+  "comparison": [
+    {
+      "experiment": "baseline",
+      "accuracy": 0.5596330275229358,
+      "macro_precision": 0.5808510785297628,
+      "macro_recall": 0.5584418168492995,
+      "macro_f1": 0.5530238501971391
+    },
+    {
+      "experiment": "frozen",
+      "accuracy": 0.8692660550458715,
+      "macro_precision": 0.8747557088146556,
+      "macro_recall": 0.8674103599934342,
+      "macro_f1": 0.8664830892783695
+    },
+    {
+      "experiment": "finetune",
+      "accuracy": 0.875,
+      "macro_precision": 0.8762487025380609,
+      "macro_recall": 0.8736599446879348,
+      "macro_f1": 0.8724694525993909
+    }
+  ],
+  "input_size": [
+    224,
+    224
+  ],
+  "preprocessing": "RGB float32 [0,255], resize bilinear; normalisasi tersimpan dalam model",
+  "reference_hashes": {
+    "nutrition.csv": "2e401925578334829c6f8276e84a79206c37f6047dac373762a82f32b6549e77",
+    "portions.csv": "0a383e2b50cc0efd63bfd640d6dfeb4f27c30c88249509eef44e36b4dc3bf0c9"
+  },
+  "nutrition_classes_available": [
+    "Ayam Goreng",
+    "Burger",
+    "French Fries",
+    "Gado-Gado",
+    "Ikan Goreng",
+    "Mie Goreng",
+    "Nasi Goreng",
+    "Nasi Padang",
+    "Pizza",
+    "Rawon",
+    "Rendang",
+    "Sate",
+    "Soto"
+  ],
+  "notice": "Softmax bukan probabilitas kebenaran terkalibrasi atau detektor makanan di luar kelas."
+}

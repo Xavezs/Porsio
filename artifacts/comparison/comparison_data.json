@@ -1,0 +1,65 @@
+{
+  "split": "validation",
+  "selection": "best validation macro-F1 per experiment",
+  "manifest_sha256": "5c0463b174f1a962e94f58a45d1d934090365f74a4db2482c3d9dda37bfbbf54",
+  "models": [
+    {
+      "experiment": "baseline",
+      "label": "CNN baseline",
+      "validation": {
+        "accuracy": 0.5596330275229358,
+        "macro_precision": 0.5808510785297628,
+        "macro_recall": 0.5584418168492995,
+        "macro_f1": 0.5530238501971391
+      },
+      "stage_minutes": 32.40524259105,
+      "cumulative_minutes": 32.40524259105,
+      "epochs_ran": 25,
+      "best_epoch": 25,
+      "checkpoint_mib": 1.3343095779418945,
+      "train_accuracy_at_best": 0.5750679969787598,
+      "train_loss_at_best": 1.2911757230758667,
+      "val_loss_at_best": 1.3565672636032104,
+      "model_sha256": "744564b41aa6f19bfa4a1303e6161c1f9ffc2a171627e7f2d9baea4213a48b34"
+    },
+    {
+      "experiment": "frozen",
+      "label": "MobileNetV2 frozen",
+      "validation": {
+        "accuracy": 0.8692660550458715,
+        "macro_precision": 0.8747557088146556,
+        "macro_recall": 0.8674103599934342,
+        "macro_f1": 0.8664830892783695
+      },
+      "stage_minutes": 19.5617034657,
+      "cumulative_minutes": 19.5617034657,
+      "epochs_ran": 15,
+      "best_epoch": 10,
+      "checkpoint_mib": 9.375336647033691,
+      "train_accuracy_at_best": 0.9069997668266296,
+      "train_loss_at_best": 0.3023793697357178,
+      "val_loss_at_best": 0.4448949098587036,
+      "model_sha256": "1ffa82722275a3c99878b81331232b6f1dfe098513a5ba71b35e1c06640a220d"
+    },
+    {
+      "experiment": "finetune",
+      "label": "MobileNetV2 fine-tuning",
+      "validation": {
+        "accuracy": 0.875,
+        "macro_precision": 0.8762487025380609,
+        "macro_recall": 0.8736599446879348,
+        "macro_f1": 0.8724694525993909
+      },
+      "stage_minutes": 9.365083087766667,
+      "cumulative_minutes": 28.926786553466666,
+      "epochs_ran": 7,
+      "best_epoch": 2,
+      "checkpoint_mib": 20.902528762817383,
+      "train_accuracy_at_best": 0.9324758648872375,
+      "train_loss_at_best": 0.20816275477409363,
+      "val_loss_at_best": 0.41676589846611023,
+      "model_sha256": "5e4a2b62ad86bb9b4241191950f25d8cb962ca154e6a31b722a0a49fa7c45a7b"
+    }
+  ],
+  "note": "Tidak menjalankan training, inferensi baru, atau evaluasi test; semua grafik berasal dari artefak tersimpan."
+}

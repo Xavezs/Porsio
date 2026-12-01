@@ -1,0 +1,18 @@
+{
+  "classes": [
+    {"id": 0, "label": "Ayam Goreng"},
+    {"id": 1, "label": "Burger"},
+    {"id": 2, "label": "French Fries"},
+    {"id": 3, "label": "Gado-Gado"},
+    {"id": 4, "label": "Ikan Goreng"},
+    {"id": 5, "label": "Mie Goreng"},
+    {"id": 6, "label": "Nasi Goreng"},
+    {"id": 7, "label": "Nasi Padang"},
+    {"id": 8, "label": "Pizza"},
+    {"id": 9, "label": "Rawon"},
+    {"id": 10, "label": "Rendang"},
+    {"id": 11, "label": "Sate"},
+    {"id": 12, "label": "Soto"}
+  ],
+  "note": "Nama mengikuti label asli. Model tidak mengidentifikasi subjenis olahan atau bahan. Konfirmasi kategori dan referensi gizi diperlukan."
+}
