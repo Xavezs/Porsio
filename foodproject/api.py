@@ -74,7 +74,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Saji API", lifespan=lifespan)
+app = FastAPI(title="Porsio API", lifespan=lifespan)
 
 
 @app.get("/api/catalog")

@@ -1,6 +1,6 @@
-# Saji
+# Porsio
 
-Saji mengenali 13 jenis makanan dari foto dan menghitung estimasi gizi berdasarkan porsi yang kamu masukkan. Tampilannya pakai React, API-nya pakai FastAPI, dan modelnya MobileNetV2.
+Porsio mengenali 13 jenis makanan dari foto dan menghitung estimasi gizi berdasarkan porsi yang kamu masukkan. Tampilannya pakai React, API-nya pakai FastAPI, dan modelnya MobileNetV2.
 
 ## Cara menjalankan
 
@@ -23,6 +23,8 @@ Buka **http://127.0.0.1:8000**. Unggah foto JPG/PNG, cek hasil prediksi, lalu ma
 Pada 870 foto uji, MobileNetV2 fine-tuned mendapat akurasi **86,44%** dan macro-F1 **86,17%**.
 
 [Grafik perbandingan tiga model](artifacts/comparison) · [Confusion matrix](artifacts/final_test/confusion_matrix.png)
+
+`artifacts/` berisi hasil training. `app_bundle/` menyimpan model dan data gizi yang dipakai aplikasi. `comparison/` berisi grafik perbandingan, dan `final_test/` berisi hasil evaluasi model akhir.
 
 ## Training ulang
 

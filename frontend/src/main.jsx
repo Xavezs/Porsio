@@ -77,7 +77,7 @@ function PhotoPanel({ available, onChoose, photo, predictions, loading, error })
       </div>
       <div className="prediction-status" aria-live="polite">
         {available === false && <p className="message">Model foto belum tersedia. Pilih makanan secara manual.</p>}
-        {loading && <p className="message loading">Saji sedang mengenali makanan…</p>}
+        {loading && <p className="message loading">Porsio sedang mengenali makanan…</p>}
         {error && <p className="message error" role="alert">{error}</p>}
         {predictions.length > 0 && (
           <div className="prediction">
@@ -340,7 +340,7 @@ function App() {
   return (
     <div className="site">
       <header className="site-header">
-        <a className="brand" href="/" aria-label="Saji, halaman utama"><img src={mark} alt="" />saji<span>.</span></a>
+        <a className="brand" href="/" aria-label="Porsio, halaman utama"><img src={mark} alt="" />porsio<span>.</span></a>
         <a href="#results-title">Ringkasan gizi <span aria-hidden="true">↘</span></a>
       </header>
       <main>
@@ -348,7 +348,7 @@ function App() {
           <h1>Kenali makanannya.<br /><em>Perkirakan gizinya.</em></h1>
           <p>Unggah foto makanan, konfirmasi jenisnya, lalu masukkan porsi untuk melihat estimasi energi dan zat gizi.</p>
         </section>
-        {catalogError && <p className="message error" role="alert">Saji belum terhubung ke server. Muat ulang halaman untuk mencoba lagi.</p>}
+        {catalogError && <p className="message error" role="alert">Porsio belum terhubung ke server. Muat ulang halaman untuk mencoba lagi.</p>}
         <div className="workspace">
           <PhotoPanel available={catalog?.photo_available} onChoose={choosePhoto} photo={photo}
             predictions={predictions} loading={photoLoading} error={photoError} />
