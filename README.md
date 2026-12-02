@@ -25,7 +25,3 @@ Pada 870 foto uji, MobileNetV2 fine-tuned mendapat akurasi **86,44%** dan macro-
 [Grafik perbandingan tiga model](training_results/comparison) · [Confusion matrix](training_results/final_test/confusion_matrix.png)
 
 `training_results/` berisi model dan data gizi di `app_bundle/`, grafik perbandingan di `comparison/`, dan evaluasi model akhir di `final_test/`.
-
-## Training ulang
-
-Buka [notebook](Training_Colab_Simple.ipynb) di Colab, aktifkan GPU, lalu jalankan sel dari atas. Siapkan ZIP proyek dan [ZIP dataset dari Kaggle](https://www.kaggle.com/datasets/rizkyyk/dataset-food-classification). Atur lokasi dataset di bagian **Dataset dan GPU**.
